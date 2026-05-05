@@ -145,6 +145,5 @@
 | [micro-go-book](https://github.com/longjoy/micro-go-book) | 《Go语言高并发与微服务实战》代码 | 567 | Go |
 | [protoc-gen-go-gin](https://github.com/mohuishou/protoc-gen-go-gin) | 从 protobuf 生成 gin HTTP 服务 | 120 | Go |
 | [tracee](https://github.com/aquasecurity/tracee) | Linux 运行时安全和取证 (eBPF) | 4.4k | Go |
-| [chromium-sync-server](https://github.com/jackyzy823/chromium-sync-server) | 自建 Chromium 同步服务器 | 19 | Go |
 | [issuetracker](https://github.com/GoogleCloudPlatform/issuetracker) | GitHub Issue Tracker 邮件摘要 | 12 | Go |
 | [juno](https://github.com/douyu/juno) | 斗鱼微服务管理系统 | 485 | JavaScript |

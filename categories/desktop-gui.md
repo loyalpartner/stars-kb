@@ -104,3 +104,24 @@
 | [Dozer](https://github.com/Mortennn/Dozer) | 隐藏 macOS 菜单栏图标 | 8.6k | Swift |
 | [keyboard](https://github.com/jasonrudolph/keyboard) | 更有用的键盘配置 | 2.2k | Lua |
 | [awesome-hammerspoon](https://github.com/ashfinal/awesome-hammerspoon) | Hammerspoon 配置 | 1.3k | Lua |
+
+## 2026-05 新增
+
+| 项目 | 描述 | Stars | 语言 |
+|------|------|-------|------|
+| [Hyprland](https://github.com/hyprwm/Hyprland) | Hyprland is an independent, highly customizable, dynamic tiling Wayland compositor that doesn't sacrifice on its looks. | 35.5k | C++ |
+| [sway](https://github.com/swaywm/sway) | i3-compatible Wayland compositor | 16.9k | C |
+| [xwayland-satellite](https://github.com/Supreeeme/xwayland-satellite) | Xwayland outside your Wayland | 938 | Rust |
+| [cocoa-way](https://github.com/J-x-Z/cocoa-way) | Native macOS Wayland Compositor written in Rust using Smithay. Experience seamless Linux app streaming on macOS without XQuartz. | 883 | Rust |
+| [cosmic-comp](https://github.com/pop-os/cosmic-comp) | Compositor for the COSMIC desktop environment | 767 | Rust |
+| [jay](https://github.com/mahkoh/jay) | A Wayland Compositor | 614 | Rust |
+| [miro](https://github.com/vincent-uden/miro) | A native pdf viewer for Windows and Linux (Wayland/X11) with configurable keybindings. | 476 | Rust |
+| [client-toolkit](https://github.com/Smithay/client-toolkit) | Smithay's toolkit for writing wayland clients | 402 | Rust |
+| [wayland-explorer](https://github.com/vially/wayland-explorer) | Easily browse and read Wayland protocols documentation | 330 | TypeScript |
+| [ksni](https://github.com/iovxw/ksni) | A Rust implementation of the KDE/freedesktop StatusNotifierItem specification | 132 | Rust |
+| [fydeRhythm](https://github.com/FydeOS/fydeRhythm) | fydeRhythm (真文韵输入法): a redesigned CJK IME for FydeOS that also works on ChromeOS Flex and Chromebooks. | 126 | JavaScript |
+| [raffi](https://github.com/chmouel/raffi) | fuzzel/iced launcher based on yaml configuration | 93 | Rust |
+| [emskin](https://github.com/emskin/emskin) | Nested Wayland compositor for Emacs | 92 | Rust |
+| [zskins](https://github.com/emskin/zskins) | A small sute of Wayland desktop components | 4 | Rust |
+| [gtk-icon-finder](https://github.com/loyalpartner/gtk-icon-finder) | Find GTK icon files by name using node-gtk | 1 | TypeScript |
+

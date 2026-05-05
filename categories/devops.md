@@ -71,3 +71,13 @@
 |------|------|-------|------|
 | [acme.sh](https://github.com/acmesh-official/acme.sh) | 纯 Shell ACME 客户端 | 45.9k | Shell |
 | [mkcert](https://github.com/FiloSottile/mkcert) | 零配置本地可信开发证书 | 58.2k | Go |
+
+## 2026-05 新增
+
+| 项目 | 描述 | Stars | 语言 |
+|------|------|-------|------|
+| [docker-kasm](https://github.com/linuxserver/docker-kasm) | Kasm Workspaces platform provides enterprise-class orchestration, data loss prevention, and web streaming technology to enable the delivery of containerized workloads to your br... | 460 | Shell |
+| [docker-baseimage-selkies](https://github.com/linuxserver/docker-baseimage-selkies) | Base Images for remote web based Linux desktops using Selkies for many popular distros. | 196 | C |
+| [docker-chrome](https://github.com/linuxserver/docker-chrome) | About Web accessible Chrome inside an Debian Container | 48 | Dockerfile |
+| [uos-docker-minimal](https://github.com/sleepwalkera/uos-docker-minimal) | Build  minimal Docker image for UOS Desktop Professional Edition using the official repository that requires HTTP authentication. | 2 | Dockerfile |
+

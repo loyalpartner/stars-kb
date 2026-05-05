@@ -68,3 +68,13 @@
 | 项目 | 描述 | Stars | 语言 |
 |------|------|-------|------|
 | [ghproxy](https://github.com/WJQSERVER-STUDIO/ghproxy) | Go 高性能 GitHub 代理加速 | 671 | Go |
+
+## 2026-05 新增
+
+| 项目 | 描述 | Stars | 语言 |
+|------|------|-------|------|
+| [neko](https://github.com/m1k1o/neko) | A self hosted virtual browser that runs in docker and uses WebRTC. | 20.8k | Go |
+| [ttyd](https://github.com/tsl0922/ttyd) | Share your terminal over the web | 11.6k | C |
+| [bore](https://github.com/ekzhang/bore) | 🕳 bore is a simple CLI tool for making tunnels to localhost | 11.1k | Rust |
+| [sshx](https://github.com/ekzhang/sshx) | Fast, collaborative live terminal sharing over the web | 7.5k | Rust |
+

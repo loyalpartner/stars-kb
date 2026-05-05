@@ -66,3 +66,15 @@
 | [crconsole](https://github.com/sidorares/crconsole) | Chrome 远程 JS 控制台 | 261 | JavaScript |
 | [godet](https://github.com/raff/godet) | Chrome DevTools Go 远程客户端 | 401 | Go |
 | [marktext](https://github.com/marktext/marktext) | 简洁优雅的 Markdown 编辑器 | 54.2k | JavaScript |
+
+## 2026-05 新增
+
+| 项目 | 描述 | Stars | 语言 |
+|------|------|-------|------|
+| [servo](https://github.com/servo/servo) | Servo aims to empower developers with a lightweight, high-performance alternative for embedding web technologies in applications. | 36.6k | Rust |
+| [v86](https://github.com/copy/v86) | x86 PC emulator and x86-to-wasm JIT, running in the browser | 22.9k | JavaScript |
+| [rebrowser-patches](https://github.com/rebrowser/rebrowser-patches) | Collection of patches for puppeteer and playwright to avoid automation detection and leaks. Helps to avoid Cloudflare and DataDome CAPTCHA pages. Easy to patch/unpatch, can be e... | 1.3k | JavaScript |
+| [go-sync](https://github.com/brave/go-sync) | Brave sync server v2 | 336 | Go |
+| [selfsync](https://github.com/loyalpartner/selfsync) | Self-hosted Chrome / Edge Sync server. 自托管 Chrome / Edge 同步服务器 — 书签、密码、偏好等浏览器数据留在本地，不经过 Google 或 Microsoft | 255 | Rust |
+| [phibrowser-mac](https://github.com/phibrowser/phibrowser-mac) | Phi Browser for macOS | 32 | Swift |
+

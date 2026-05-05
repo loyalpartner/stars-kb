@@ -109,3 +109,11 @@
 | [btk](https://github.com/taoso/btk) | 虚拟蓝牙键盘 | 286 | Python |
 | [fcitx5-anytalk](https://github.com/yizhisec/fcitx5-anytalk) | Fcitx5 输入法 | 1 | Zig |
 | [dbus-router](https://github.com/loyalpartner/dbus-router) | 双上游 D-Bus 路由库 | 1 | Python |
+
+## 2026-05 新增
+
+| 项目 | 描述 | Stars | 语言 |
+|------|------|-------|------|
+| [spank](https://github.com/taigrr/spank) | Slap your MacBook, it yells back. Uses Apple Silicon accelerometer via IOKit HID. | 4.6k | Go |
+| [busd](https://github.com/z-galaxy/busd) | A D-Bus bus (broker) implementation based on zbus | 149 | Rust |
+

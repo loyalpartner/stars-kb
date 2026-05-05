@@ -14,7 +14,7 @@
 | [commands](https://github.com/wshobson/commands) | Claude Code 的生产级 slash commands 集合 | 2.1k | N/A |
 | [claude-code-workflows](https://github.com/OneRedOak/claude-code-workflows) | Claude Code 最佳工作流和配置 | 3.7k | N/A |
 | [Agent-Skills-for-Context-Engineering](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering) | 上下文工程、多 Agent 架构的 Agent Skills 综合集合 | 13.4k | Python |
-| [Auto-Claude](https://github.com/AndyMik90/Auto-Claude) | 自主多会话 AI 编码 | 13k | TypeScript |
+| [Aperant](https://github.com/AndyMik90/Aperant) | 自主多会话 AI 编码（原 Auto-Claude） | 14.1k | TypeScript |
 | [ccmanager](https://github.com/kbwo/ccmanager) | Claude Code/Gemini CLI/Codex CLI 等编码 Agent 会话管理器 | 917 | TypeScript |
 | [claudebox](https://github.com/RchGrav/claudebox) | Claude Code 的 Docker 开发环境 | 923 | Shell |
 
@@ -52,7 +52,7 @@
 | [spec-kit](https://github.com/github/spec-kit) | GitHub 官方 Spec 驱动开发工具包 | 74.2k | Python |
 | [OpenSpec](https://github.com/Fission-AI/OpenSpec) | AI 编码助手的 Spec 驱动开发 (SDD) | 27.7k | TypeScript |
 | [ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 专业 UI/UX 设计智能 AI Skill | 37.3k | Python |
-| [beads](https://github.com/steveyegge/beads) | 编码 Agent 的记忆升级 | 18.1k | Go |
+| [beads](https://github.com/gastownhall/beads) | 编码 Agent 的记忆升级（迁移自 steveyegge） | 23.2k | Go |
 | [crush](https://github.com/charmbracelet/crush) | 华丽的 Agentic 编码工具 | 20.9k | Go |
 | [mux](https://github.com/coder/mux) | 隔离、并行的 Agentic 开发桌面应用 | 1.3k | TypeScript |
 
@@ -114,3 +114,27 @@
 | 项目 | 描述 | Stars | 语言 |
 |------|------|-------|------|
 | [sora2api](https://github.com/TheSmallHanCat/sora2api) | 逆向账号池 API 中转 | 1.1k | Python |
+
+## 2026-05 新增
+
+| 项目 | 描述 | Stars | 语言 |
+|------|------|-------|------|
+| [gstack](https://github.com/garrytan/gstack) | Use Garry Tan's exact Claude Code setup: 23 opinionated tools that serve as CEO, Designer, Eng Manager, Release Manager, Doc Engineer, and QA | 89.5k | TypeScript |
+| [skills](https://github.com/mattpocock/skills) | Skills for Real Engineers. Straight from my .claude directory. | 60.1k | Shell |
+| [VibeVoice](https://github.com/microsoft/VibeVoice) | Open-Source Frontier Voice AI | 46.6k | Python |
+| [rtk](https://github.com/rtk-ai/rtk) | CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies | 41.9k | Rust |
+| [open-design](https://github.com/nexu-io/open-design) | 🎨 Local-first, open-source alternative to Anthropic's Claude Design. ⚡ 19 Skills · ✨ 71 brand-grade Design Systems 🖼 Generate web · desktop · mobile prototypes · slides · images... | 26.3k | TypeScript |
+| [openui](https://github.com/wandb/openui) | OpenUI let's you describe UI using your imagination, then see it rendered live. | 22.3k | TypeScript |
+| [codex-plugin-cc](https://github.com/openai/codex-plugin-cc) | Use Codex from Claude Code to review code or delegate tasks. | 17.5k | JavaScript |
+| [cmux](https://github.com/manaflow-ai/cmux) | Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents | 16.2k | Swift |
+| [omlx](https://github.com/jundot/omlx) | LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar | 12.3k | Python |
+| [Understand-Anything](https://github.com/Lum1104/Understand-Anything) | Graphs that teach > graphs that impress. Turn any code, or knowledge base (Karpathy LLM wiki), into an interactive knowledge graph you can explore, search, and ask questions abo... | 12.2k | TypeScript |
+| [Toonflow-app](https://github.com/HBAI-Ltd/Toonflow-app) | Toonflow 是开源一站式 AI 短剧创作工具，将小说、剧本快速转化为动画短剧。集成 AI 编剧、智能分镜、角色与视频生成，跨平台桌面端轻量部署，助力创作者低成本批量产出视觉内容。Toonflow is an open-source AI tool that turns stories and scripts into animated short... | 7.6k | HTML |
+| [ChatLab](https://github.com/ChatLab/ChatLab) | Rediscover your social memories with local, AI-powered analysis. 本地化的聊天记录分析工具，通过 AI Agent 回顾你的社交记忆。 | 6.2k | TypeScript |
+| [worktrunk](https://github.com/max-sixty/worktrunk) | Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows | 4.9k | Rust |
+| [CCometixLine](https://github.com/Haleclipse/CCometixLine) | Claude Code statusline tool written in Rust | 2.9k | Rust |
+| [clawpanel](https://github.com/qingchencloud/clawpanel) | 🦞 OpenClaw & Hermes Agent 多引擎 AI 管理面板 — 内置 AI 助手（工具调用 + 图片识别 + 多模态），一键安装 \| Tauri v2 跨平台桌面应用 \| 11 种语言 | 2.6k | JavaScript |
+| [Whisper-Input](https://github.com/ErlichLiu/Whisper-Input) | 可以实现按下 Option 按钮开始录制，抬起按钮就结束录制，并调用 Groq Whisper Large V3 Turbo 模型进行转译，由于 Groq 的速度非常快，所以大部分的语音输入都可以在 1-2s 内反馈。并且得益于 whisper 的强大能力，转译效果非常不错。 | 595 | Python |
+| [lazycat-skills](https://github.com/whoamihappyhacking/lazycat-skills) | 这是一套专为 **懒猫微服 (LazyCat MicroServer)** 平台开发者打造的 AI 智能体技能包 (Agent Skills)。 | 40 | - |
+| [AivoClaw](https://github.com/yuanyuekejiJN/AivoClaw) | 好看又好用的 OpenClaw 跨平台桌面客户端，一键安装，图形化配置大模型与技能，内置 50+ 精选技能，商店 12000+ 技能一键搜索安装，内置 飞书、QQ、企业微信、钉钉等IM管理 ，养龙虾就用AivoClaw。 | 18 | TypeScript |
+

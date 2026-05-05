@@ -4,7 +4,7 @@
 
 | 项目 | 描述 | Stars | 语言 |
 |------|------|-------|------|
-| [developer-roadmap](https://github.com/kamranahmedse/developer-roadmap) | 交互式开发者路线图 | 350.2k | TypeScript |
+| [developer-roadmap](https://github.com/nilbuild/developer-roadmap) | 交互式开发者路线图（迁移自 kamranahmedse） | 354.2k | TypeScript |
 | [33-js-concepts](https://github.com/leonardomso/33-js-concepts) | 每个开发者应知的 33 个 JS 概念 | 66.3k | JavaScript |
 | [material-web](https://github.com/material-components/material-web) | Material Design Web Components | 10.8k | SCSS |
 | [vue-admin-template](https://github.com/PanJiaChen/vue-admin-template) | Vue 2.0 最小管理模板 | 20.5k | JavaScript |
@@ -91,3 +91,14 @@
 | [node-xdg-apps](https://github.com/Holusion/node-xdg-apps) | Node.js XDG 应用查找 | 4 | JavaScript |
 | [qqlib](https://github.com/gera2ld/qqlib) | 基于 WebQQ 的 QQ 登录库 | 158 | Python |
 | [qqloginjs](https://github.com/LeoHuang2015/qqloginjs) | QQ 模拟登录实现（JS） | 120 | JavaScript |
+
+## 2026-05 新增
+
+| 项目 | 描述 | Stars | 语言 |
+|------|------|-------|------|
+| [bun](https://github.com/oven-sh/bun) | Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one | 89.6k | Zig |
+| [npkill](https://github.com/voidcosmos/npkill) | List any node_modules 📦 dir in your system and how heavy they are. You can then select which ones you want to erase to free up space 🧹 | 9.2k | TypeScript |
+| [fiora](https://github.com/yinxin630/fiora) | An interesting open source chat application. Developed with node.js, mongoDB, socket.io and react | 7.1k | TypeScript |
+| [percival](https://github.com/ekzhang/percival) | 📝 Web-based, reactive Datalog notebooks for data analysis and visualization | 634 | Rust |
+| [composing.studio](https://github.com/ekzhang/composing.studio) | Collaborative music composition for everyone. | 544 | TypeScript |
+

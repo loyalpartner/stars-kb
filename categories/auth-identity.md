@@ -56,3 +56,10 @@
 | [fxa](https://github.com/mozilla/fxa) | Mozilla Accounts 单仓库 | 666 | TypeScript |
 | [fxa-auth-server](https://github.com/mozilla/fxa-auth-server) | Firefox Accounts 认证服务器 | 397 | JavaScript |
 | [syncserver](https://github.com/mozilla-services/syncserver) | 自建 Firefox 同步服务器 | 2k | Python |
+
+## 2026-05 新增
+
+| 项目 | 描述 | Stars | 语言 |
+|------|------|-------|------|
+| [kanidm](https://github.com/kanidm/kanidm) | Kanidm: A simple, secure, and fast identity management platform | 4.9k | Rust |
+

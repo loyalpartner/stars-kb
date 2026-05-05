@@ -66,3 +66,11 @@
 | [zeal](https://github.com/zealdocs/zeal) | 离线文档浏览器 (类 Dash) | 12.5k | C++ |
 | [text-app](https://github.com/GoogleChromeLabs/text-app) | ChromeOS 文本编辑器 | 564 | JavaScript |
 | [dotfiles](https://github.com/Valloric/dotfiles) | 开发者 dotfiles 配置集 | 219 | Python |
+
+## 2026-05 新增
+
+| 项目 | 描述 | Stars | 语言 |
+|------|------|-------|------|
+| [vim](https://github.com/vim/vim) | The official Vim repository | 40.3k | Vim Script |
+| [rust-elrpc](https://github.com/eval-exec/rust-elrpc) | Rust implementation of Emacs RPC (EPC) protocol | 1 | Rust |
+

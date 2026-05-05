@@ -91,3 +91,12 @@
 | 项目 | 描述 | Stars | 语言 |
 |------|------|-------|------|
 | [ApexRevengeOld](https://github.com/zzyGodofWar/ApexRevengeOld) | APEX 游戏外挂（已停更/已检测） | 5 | C++ |
+
+## 2026-05 新增
+
+| 项目 | 描述 | Stars | 语言 |
+|------|------|-------|------|
+| [Emergency-Response-Notes](https://github.com/Bypass007/Emergency-Response-Notes) | 应急响应实战笔记，一个安全工程师的自我修养。 | 5.5k | - |
+| [MachOView](https://github.com/gdbinit/MachOView) | MachOView fork | 2.9k | C |
+| [bun-demincer](https://github.com/vicnaum/bun-demincer) | Decompiler, deminifier and deobfuscator for Bun-compiled standalone JavaScript binaries | 193 | JavaScript |
+

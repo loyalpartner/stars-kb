@@ -57,10 +57,17 @@
 
 | 项目 | 描述 | Stars | 语言 |
 |------|------|-------|------|
-| [stripe-sync-engine](https://github.com/supabase/stripe-sync-engine) | 同步 Stripe 到 Postgres | 996 | TypeScript |
+| [sync-engine](https://github.com/stripe/sync-engine) | 同步 Stripe 到 Postgres（迁移自 supabase） | 1k | TypeScript |
 
 ## 商业智能
 
 | 项目 | 描述 | Stars | 语言 |
 |------|------|-------|------|
 | [evidence](https://github.com/evidence-dev/evidence) | BI 即代码：SQL + Markdown 数据可视化 | 6k | JavaScript |
+
+## 2026-05 新增
+
+| 项目 | 描述 | Stars | 语言 |
+|------|------|-------|------|
+| [agentfs](https://github.com/tursodatabase/agentfs) | The filesystem for agents. | 3.1k | Rust |
+

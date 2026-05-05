@@ -142,3 +142,10 @@
 | [2023s-rcore-loyalpartner](https://github.com/LearningOS/2023s-rcore-loyalpartner) | rCore 个人练习 | 1 | N/A |
 | [2023a-rcore-loyalpartner](https://github.com/LearningOS/2023a-rcore-loyalpartner) | rCore 个人练习 | 1 | N/A |
 | [2023s-ucore-loyalpartner](https://github.com/LearningOS/2023s-ucore-loyalpartner) | uCore 个人练习 | 1 | Makefile |
+
+## 2026-05 新增
+
+| 项目 | 描述 | Stars | 语言 |
+|------|------|-------|------|
+| [rust-skills](https://github.com/actionbook/rust-skills) | Rust Developer AI Assistance System — Meta-Problem-Driven Knowledge Indexing | 1.1k | Shell |
+

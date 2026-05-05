@@ -5,7 +5,7 @@
 | 项目 | 描述 | Stars | 语言 |
 |------|------|-------|------|
 | [coding-interview-university](https://github.com/jwasham/coding-interview-university) | 完整的计算机科学学习计划 | 337.6k | N/A |
-| [developer-roadmap](https://github.com/kamranahmedse/developer-roadmap) | 交互式开发者路线图 | 350.2k | TypeScript |
+| [developer-roadmap](https://github.com/nilbuild/developer-roadmap) | 交互式开发者路线图（迁移自 kamranahmedse） | 354.2k | TypeScript |
 
 ## AI & LLM 学习
 
@@ -114,3 +114,10 @@
 | [android_qq](https://github.com/cainiaocome/android_qq) | Android QQ 学习 | 5 | Python |
 | [zituoguan](https://github.com/zituoguan/zituoguan) | 紫陀观 | 70 | N/A |
 | [third](https://github.com/Erriy/third) | 第三方工具集 | 49 | JavaScript |
+
+## 2026-05 新增
+
+| 项目 | 描述 | Stars | 语言 |
+|------|------|-------|------|
+| [CarNote](https://github.com/Kaiyuan/CarNote) | 车辆信息记录 | 22 | Vue |
+
